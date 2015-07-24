@@ -1,2 +1,5 @@
-Welcome to the mynotes wiki!
-Java Exception
+
+try {
+} catch (Exception e) {
+} finally {
+}
